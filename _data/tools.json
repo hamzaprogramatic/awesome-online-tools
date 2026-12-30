@@ -5427,6 +5427,14 @@
     "featured": false
   },
   {
+    "name": "GPS Speedometer",
+    "url": "https://www.gpsspeedometer.net/",
+    "description": "Free browser GPS speedometer showing real-time speed in km/h and mph, with converters and calculators in 37 languages. No sign-up needed.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
@@ -6866,6 +6874,3 @@
     "featured": false
   }
 ]
-
-
-
